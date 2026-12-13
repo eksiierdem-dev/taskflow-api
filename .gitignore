@@ -1,0 +1,7 @@
+# Bağımlılıklar (GitHub'a ASLA yüklenmez!)
+node_modules/
+
+# Sistem ve ortam dosyaları
+.env
+.DS_Store
+Thumbs.db
